@@ -1,0 +1,22 @@
+{
+  "slug": "clear-skin-derma",
+  "name": "Clear Skin Dermatology",
+  "doctorLine": "Dr. Meera Kulkarni, MBBS, MD (Dermatology)",
+  "specialty": "dermatology",
+  "area": "Bandra West",
+  "city": "Mumbai",
+  "rating": "4.9",
+  "reviewCount": "340+",
+  "hoursShort": "Mon to Sat, 10:30 AM to 8:00 PM",
+  "hoursList": [
+    { "days": "Mon to Sat", "time": "10:30 AM to 1:30 PM, 5:00 PM to 8:00 PM" },
+    { "days": "Sunday", "time": "Closed" }
+  ],
+  "phoneDisplay": "+91 98000 44556",
+  "phoneRaw": "+919800044556",
+  "whatsappNumber": "919800044556",
+  "address": "Suite 3, 2nd Floor, Linking Road, Bandra West, Mumbai 400050",
+  "landmark": "Opposite National College Bus Stop. Lift available.",
+  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Linking+Road+Bandra+West+Mumbai+400050",
+  "notePlaceholder": "Example: Hair fall review for first visit"
+}

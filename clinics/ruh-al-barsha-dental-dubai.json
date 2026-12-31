@@ -1,0 +1,35 @@
+{
+  "slug": "ruh-al-barsha-dental-dubai",
+  "name": "Ruh Al Barsha Dental Clinic",
+  "specialty": "dental",
+  "categoryLabel": "Dental Clinic",
+  "area": "Al Barsha, Dubai",
+  "city": "",
+  "rating": "5.0",
+  "reviewCount": "160",
+  "hoursShort": "Call or WhatsApp for today's timings",
+  "phoneDisplay": "+971 56 166 7466",
+  "phoneRaw": "+971561667466",
+  "whatsappNumber": "971561667466",
+  "address": "Rania Business Center, 3rd Floor, 306, Al Barsha, Dubai, UAE",
+  "landmark": "Suite 306, 3rd Floor, Rania Business Center, Al Barsha",
+  "mapsUrl": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x3e5f6b22c28159f1:0xa9475ac21ebb193e?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+  "notePlaceholder": "Example: Checkup, cleaning, or whitening inquiry",
+  "trustPoints": [
+    {
+      "icon": "star",
+      "title": "5.0 Google Rating (160 reviews)",
+      "desc": "Verified Google reviews from dental patients in Al Barsha."
+    },
+    {
+      "icon": "mapPinTrust",
+      "title": "Rania Business Center, Al Barsha",
+      "desc": "Easy-to-find clinic at 3rd Floor, Suite 306, Dubai."
+    },
+    {
+      "icon": "messageTrust",
+      "title": "1-tap WhatsApp booking",
+      "desc": "Pick your treatment and slot, then confirm directly with the desk."
+    }
+  ]
+}

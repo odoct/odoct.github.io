@@ -1,0 +1,22 @@
+{
+  "slug": "active-stride-physio",
+  "name": "Active Stride Physiotherapy",
+  "doctorLine": "Dr. Karthik Menon, BPT, MPT (Ortho)",
+  "specialty": "physiotherapy",
+  "area": "Koramangala",
+  "city": "Bengaluru",
+  "rating": "4.8",
+  "reviewCount": "290+",
+  "hoursShort": "Mon to Sat, 8:00 AM to 8:00 PM",
+  "hoursList": [
+    { "days": "Mon to Sat", "time": "8:00 AM to 12:30 PM, 4:00 PM to 8:00 PM" },
+    { "days": "Sunday", "time": "Closed" }
+  ],
+  "phoneDisplay": "+91 98000 11223",
+  "phoneRaw": "+919800011223",
+  "whatsappNumber": "919800011223",
+  "address": "24, Ground Floor, 80 Feet Road, 4th Block, Koramangala, Bengaluru 560034",
+  "landmark": "Near Sony World Signal. Ground floor entry for easy mobility.",
+  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=80+Feet+Road+4th+Block+Koramangala+Bengaluru+560034",
+  "notePlaceholder": "Example: Lower back stiffness since Monday"
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "dr-nivedita-dental",
+  "name": "Dr. Nivedita's Dental & Implant Centre",
+  "specialty": "dental",
+  "categoryLabel": "Dental Clinic",
+  "area": "Greater Noida West (Near Gaur Chowk)",
+  "city": "",
+  "rating": "4.9",
+  "reviewCount": "415",
+  "hoursShort": "Call or WhatsApp for today's timings",
+  "phoneDisplay": "+91 98188 89810",
+  "phoneRaw": "+919818889810",
+  "whatsappNumber": "919818889810",
+  "address": "Shop No. G49C, Ground Floor, Galaxy Blue Sapphire Plaza, Greater Noida W Rd, near Gaur Chowk, Sector 4, Ghaziabad, Uttar Pradesh 201016",
+  "landmark": "Ground Floor, Galaxy Blue Sapphire Plaza, near Gaur Chowk",
+  "mapsUrl": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x390cef664eb75ae3:0x4e65ffcaa8d84924?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+  "notePlaceholder": "Example: First visit, tooth pain, or implant consult",
+  "trustPoints": [
+    {
+      "icon": "star",
+      "title": "4.9 Google Rating (415 reviews)",
+      "desc": "Verified patient reviews on Google for dental and implant care."
+    },
+    {
+      "icon": "mapPinTrust",
+      "title": "Ground floor near Gaur Chowk",
+      "desc": "Located at Galaxy Blue Sapphire Plaza, Sector 4, Greater Noida West."
+    },
+    {
+      "icon": "messageTrust",
+      "title": "1-tap WhatsApp booking",
+      "desc": "Choose your treatment and preferred slot, then send one clean message."
+    }
+  ]
+}

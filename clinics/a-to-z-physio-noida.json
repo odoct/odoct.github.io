@@ -1,0 +1,35 @@
+{
+  "slug": "a-to-z-physio-noida",
+  "name": "A to Z Physiotherapy Clinic",
+  "specialty": "physiotherapy",
+  "categoryLabel": "Physiotherapy Clinic",
+  "area": "Noida Sector 50",
+  "city": "",
+  "rating": "4.9",
+  "reviewCount": "376",
+  "hoursShort": "Call or WhatsApp for today's timings",
+  "phoneDisplay": "+91 120 413 5989",
+  "phoneRaw": "+911204135989",
+  "whatsappNumber": "911204135989",
+  "address": "B-45, Basement, Central Mkt, Opp ICICI Bank, Sector 50, Noida, Uttar Pradesh 201303",
+  "landmark": "Central Market, opposite ICICI Bank, Sector 50",
+  "mapsUrl": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x390ce5930ce2b447:0x248b005062d78b0c?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+  "notePlaceholder": "Example: Lower back stiffness or knee pain",
+  "trustPoints": [
+    {
+      "icon": "star",
+      "title": "4.9 Google Rating (376 reviews)",
+      "desc": "Verified patient feedback on Google for physiotherapy sessions."
+    },
+    {
+      "icon": "mapPinTrust",
+      "title": "Central Market, Sector 50",
+      "desc": "Opposite ICICI Bank at B-45, Noida Sector 50."
+    },
+    {
+      "icon": "messageTrust",
+      "title": "1-tap WhatsApp booking",
+      "desc": "Pick your therapy need and preferred slot to message the clinic."
+    }
+  ]
+}

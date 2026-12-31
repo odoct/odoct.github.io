@@ -1,0 +1,35 @@
+{
+  "slug": "dr-kaushik-skin-clinic",
+  "name": "Dr K U Kaushik (Neelakantha Clinic)",
+  "specialty": "dermatology",
+  "categoryLabel": "Dermatology / Skin Clinic",
+  "area": "Greater Noida West (Tech Zone IV)",
+  "city": "",
+  "rating": "4.7",
+  "reviewCount": "357",
+  "hoursShort": "Call or WhatsApp for today's timings",
+  "phoneDisplay": "+91 70073 94369",
+  "phoneRaw": "+917007394369",
+  "whatsappNumber": "917007394369",
+  "address": "First Floor, Cherry Arcade, Ek Murti Gol Chakkar, Tech Zone IV, Greater Noida, Uttar Pradesh 201318",
+  "landmark": "First Floor, Cherry Arcade, near Ek Murti Gol Chakkar",
+  "mapsUrl": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x390ce590ddac0911:0xe254e15222820e4f?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+  "notePlaceholder": "Example: First visit for skin or hair consultation",
+  "trustPoints": [
+    {
+      "icon": "star",
+      "title": "4.7 Google Rating (357 reviews)",
+      "desc": "Verified Google reviews from skin and hair consultation patients."
+    },
+    {
+      "icon": "mapPinTrust",
+      "title": "Tech Zone IV, Greater Noida West",
+      "desc": "First Floor, Cherry Arcade at Ek Murti Gol Chakkar."
+    },
+    {
+      "icon": "messageTrust",
+      "title": "1-tap WhatsApp booking",
+      "desc": "Choose your skin concern and preferred slot to send a quick request."
+    }
+  ]
+}

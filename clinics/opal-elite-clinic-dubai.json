@@ -1,0 +1,35 @@
+{
+  "slug": "opal-elite-clinic-dubai",
+  "name": "Opal Elite Clinic",
+  "specialty": "dental",
+  "categoryLabel": "Dental Clinic",
+  "area": "Downtown Dubai",
+  "city": "",
+  "rating": "4.7",
+  "reviewCount": "109",
+  "hoursShort": "Call or WhatsApp for today's timings",
+  "phoneDisplay": "+971 54 888 8041",
+  "phoneRaw": "+971548888041",
+  "whatsappNumber": "971548888041",
+  "address": "Westburry Office Tower, Marasi Drive, 30th Floor 3001, Burj Khalifa Blvd, Dubai, UAE",
+  "landmark": "30th Floor, Unit 3001, Westburry Office Tower, Marasi Drive",
+  "mapsUrl": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x3e5f69845f53f6f3:0xc10d957a8c968360?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+  "notePlaceholder": "Example: First visit consultation or dental cleaning",
+  "trustPoints": [
+    {
+      "icon": "star",
+      "title": "4.7 Google Rating (109 reviews)",
+      "desc": "Verified Google feedback from dental patients in Downtown Dubai."
+    },
+    {
+      "icon": "mapPinTrust",
+      "title": "Westburry Office Tower, Marasi Drive",
+      "desc": "30th Floor, 3001, Burj Khalifa Blvd, Downtown Dubai."
+    },
+    {
+      "icon": "messageTrust",
+      "title": "1-tap WhatsApp booking",
+      "desc": "Select your treatment and time slot, then send one direct request."
+    }
+  ]
+}

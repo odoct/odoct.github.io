@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Clinic Name | Book on WhatsApp</title>
+  <meta name="description" content="Quick mobile appointment booking on WhatsApp. Pick your treatment, choose a time slot, and send a confirmation message.">
+  <meta name="theme-color" content="#0f5c59">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f5c59'/%3E%3Cpath d='M16 8v16M8 16h16' stroke='%23fff' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="../shared/styles.css">
+</head>
+<body>
+  <div id="clinic-app"></div>
+  <noscript>
+    <div style="max-width:440px;margin:24px auto;padding:16px;font-family:system-ui,sans-serif;">
+      Please enable JavaScript to use the quick WhatsApp booking form.
+    </div>
+  </noscript>
+
+  <script>
+    // Edit ONLY this block to launch a new clinic page in under 2 minutes.
+    // Supported specialty values: "dental", "physiotherapy", "dermatology".
+    // Leave treatments or slots empty/omitted to automatically use the specialty preset.
+    window.CLINIC_CONFIG = {
+      name: "Clinic Name Here",
+      doctorLine: "Dr. First Last, BDS / BPT / MD",
+      specialty: "dental",
+      area: "Area Name",
+      city: "City Name",
+      rating: "4.9",
+      reviewCount: "250+",
+      hoursShort: "Mon to Sat, 10:00 AM to 8:00 PM",
+      hoursList: [
+        { days: "Mon to Sat", time: "10:00 AM to 1:30 PM, 4:00 PM to 8:00 PM" },
+        { days: "Sunday", time: "Closed" }
+      ],
+      phoneDisplay: "+91 90000 00000",
+      phoneRaw: "+919000000000",
+      whatsappNumber: "919000000000",
+      address: "Shop 12, Main Road, Area Name, City 560001",
+      landmark: "Near Landmark Name, parking available",
+      mapsUrl: "https://maps.google.com/?q=Clinic+Name+City"
+      // Optional overrides:
+      // notePlaceholder: "Example: Tooth pain since 2 days",
+      // treatments: [ { id: "checkup", name: "Checkup", shortLabel: "Checkup", desc: "...", icon: "shield" } ],
+      // slots: [ { id: "today-morning", label: "Today Morning", time: "10 AM to 1 PM" } ],
+      // trustPoints: [ { icon: "star", title: "...", desc: "..." } ]
+    };
+  </script>
+  <script src="../shared/presets.js"></script>
+  <script src="../shared/booking.js"></script>
+</body>
+</html>
