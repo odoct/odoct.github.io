@@ -1,0 +1,35 @@
+{
+  "slug": "rana-dental-noida",
+  "name": "Rana Dental",
+  "specialty": "dental",
+  "categoryLabel": "Dental Clinic",
+  "area": "Noida Sector 22",
+  "city": "",
+  "rating": "4.9",
+  "reviewCount": "126",
+  "hoursShort": "Call or WhatsApp for today's timings",
+  "phoneDisplay": "+91 97111 84235",
+  "phoneRaw": "+919711184235",
+  "whatsappNumber": "919711184235",
+  "address": "A-42, Amaltash Marg, Block A, Sector 22, Noida, Uttar Pradesh 201307",
+  "landmark": "A-42, Amaltash Marg, Block A, Sector 22, Noida",
+  "mapsUrl": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x390ce5df82e22bcd:0x8129a2b3f3192d50?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+  "notePlaceholder": "Example: First visit, scaling, or tooth sensitivity",
+  "trustPoints": [
+    {
+      "icon": "star",
+      "title": "4.9 Google Rating (126 reviews)",
+      "desc": "Verified patient reviews on Google for dental care."
+    },
+    {
+      "icon": "mapPinTrust",
+      "title": "Amaltash Marg, Sector 22, Noida",
+      "desc": "Located at A-42, Block A, Sector 22, Noida."
+    },
+    {
+      "icon": "messageTrust",
+      "title": "1-tap WhatsApp booking",
+      "desc": "Choose your treatment and preferred slot, then send one clean message."
+    }
+  ]
+}

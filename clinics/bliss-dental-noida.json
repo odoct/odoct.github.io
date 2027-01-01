@@ -1,0 +1,35 @@
+{
+  "slug": "bliss-dental-noida",
+  "name": "Bliss Dental Care",
+  "specialty": "dental",
+  "categoryLabel": "Dental Clinic",
+  "area": "Noida Sector 61",
+  "city": "",
+  "rating": "4.8",
+  "reviewCount": "199",
+  "hoursShort": "Call or WhatsApp for today's timings",
+  "phoneDisplay": "+91 93112 89955",
+  "phoneRaw": "+919311289955",
+  "whatsappNumber": "919311289955",
+  "address": "101, Block C, Sector 61, Noida, Uttar Pradesh 201307",
+  "landmark": "101, Block C, Sector 61, Noida",
+  "mapsUrl": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x390ce51f5cc06f9f:0x971a0eb6995a8cfb?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+  "notePlaceholder": "Example: Checkup, cleaning, or tooth pain",
+  "trustPoints": [
+    {
+      "icon": "star",
+      "title": "4.8 Google Rating (199 reviews)",
+      "desc": "Verified patient reviews on Google for dental care."
+    },
+    {
+      "icon": "mapPinTrust",
+      "title": "Block C, Sector 61, Noida",
+      "desc": "Located at 101, Block C, Sector 61, Noida."
+    },
+    {
+      "icon": "messageTrust",
+      "title": "1-tap WhatsApp booking",
+      "desc": "Choose your treatment and preferred slot, then send one clean message."
+    }
+  ]
+}

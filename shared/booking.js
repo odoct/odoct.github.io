@@ -405,7 +405,6 @@
       '        <span class="icon-accent" style="margin-top:2px;">' + ICONS.pin + "</span>",
       '        <div>',
       '          <p class="location-address">' + escapeHtml(clinic.address) + "</p>",
-                 clinic.landmark ? '<p class="location-landmark">' + escapeHtml(clinic.landmark) + "</p>" : "",
       '        </div>',
       '      </div>',
       '      <div class="location-phone-row">',
