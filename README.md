@@ -14,7 +14,8 @@ Reusable, mobile-first 1-page clinic booking previews built for static hosting o
 - `template/index.html` : Clean blank template to copy for any new clinic
 - `scripts/new-clinic.mjs` : Optional zero-dependency Node generator
 - `dr-nivedita-dental/index.html` : Sample Dental clinic preview
-- `index.html` : Root preview directory hub
+- `index.html` : Public Promize X agency landing page
+- `hub/index.html` : Internal preview directory hub (auto-updated by `scripts/new-clinic.mjs`)
 
 ## Create a New Clinic in Under 2 Minutes
 

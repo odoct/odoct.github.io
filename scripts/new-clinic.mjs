@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 /**
  * Generate a new static clinic preview folder at /<slug>/index.html
- * from a JSON config file. Zero external dependencies.
+ * from a JSON config file and register it inside /hub/index.html.
+ * Zero external dependencies.
  *
  * Usage:
  *   node scripts/new-clinic.mjs path/to/clinic.json
@@ -13,11 +14,18 @@ import { fileURLToPath } from "node:url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(__dirname, "..");
+const hubFile = path.join(repoRoot, "hub", "index.html");
 
 const THEME_COLORS = {
   dental: "#0f5c59",
   physiotherapy: "#1d4e6d",
   dermatology: "#2d5a46"
+};
+
+const BADGE_META = {
+  dental: { label: "Dental", style: "" },
+  physiotherapy: { label: "Physio", style: ' style="background-color:#e7f0f6;color:#18425d;"' },
+  dermatology: { label: "Skin", style: ' style="background-color:#e8f1ec;color:#254b3a;"' }
 };
 
 function toSlug(input) {
@@ -34,6 +42,51 @@ function escapeAttr(value) {
     .replace(/"/g, "&quot;")
     .replace(/</g, "&lt;")
     .replace(/>/g, "&gt;");
+}
+
+function updateHub(slug, config, specialty, areaCity) {
+  if (!fs.existsSync(hubFile)) {
+    console.warn("Hub file not found, skipping hub update:", hubFile);
+    return;
+  }
+
+  let hubHtml = fs.readFileSync(hubFile, "utf8");
+  const href = `../${slug}/`;
+  if (hubHtml.includes(`href="${href}"`)) {
+    console.log("Hub already lists:", href);
+    return;
+  }
+
+  const badge = BADGE_META[specialty] || BADGE_META.dental;
+  const ratingText = config.rating
+    ? `${escapeAttr(config.rating)} Google Rating${config.reviewCount ? ` (${escapeAttr(config.reviewCount)})` : ""}`
+    : "";
+  const subLine = [escapeAttr(areaCity), ratingText].filter(Boolean).join(" | ");
+
+  const cardSnippet = `        <a href="${href}" class="hub-link-card">
+          <div class="hub-link-top">
+            <span style="font-size:14.5px;font-weight:700;">${escapeAttr(config.name || slug)}</span>
+            <span class="category-badge"${badge.style}>${badge.label}</span>
+          </div>
+          <p class="section-sub" style="margin-top:4px;font-size:12.5px;">${subLine}</p>
+        </a>
+
+        <!-- CLINIC_LIST_END -->`;
+
+  const marker = "        <!-- CLINIC_LIST_END -->";
+  if (!hubHtml.includes(marker)) {
+    console.warn("Hub marker not found in /hub/index.html; add clinic link manually.");
+    return;
+  }
+
+  hubHtml = hubHtml.replace(marker, cardSnippet);
+
+  const countMatches = hubHtml.match(/class="hub-link-card"/g);
+  const total = countMatches ? countMatches.length : 0;
+  hubHtml = hubHtml.replace(/Active Previews \(\d+\)/, `Active Previews (${total})`);
+
+  fs.writeFileSync(hubFile, hubHtml, "utf8");
+  console.log("Updated hub:", hubFile, `(Active Previews: ${total})`);
 }
 
 function main() {
@@ -112,6 +165,7 @@ function main() {
 
   fs.mkdirSync(outputDir, { recursive: true });
   fs.writeFileSync(outputFile, html, "utf8");
+  updateHub(slug, config, specialty, areaCity);
   console.log("Created clinic page:", outputFile);
   console.log("GitHub Pages URL: https://odoct.github.io/" + slug + "/");
 }
