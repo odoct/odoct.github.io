@@ -1,0 +1,35 @@
+{
+  "slug": "tooth-designers-noida",
+  "name": "The Tooth Designers",
+  "specialty": "dental",
+  "categoryLabel": "Dental Clinic",
+  "area": "Noida Sector 61",
+  "city": "",
+  "rating": "4.8",
+  "reviewCount": "43",
+  "hoursShort": "Call or WhatsApp for today's timings",
+  "phoneDisplay": "+91 99996 70119",
+  "phoneRaw": "+919999670119",
+  "whatsappNumber": "919999670119",
+  "address": "House no. 230, Basement, Block D, Sector 61, Noida, Uttar Pradesh 201307",
+  "landmark": "House no. 230, Block D, Sector 61, Noida",
+  "mapsUrl": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x390ce55740e83991:0x7353a46e9dc068d0?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+  "notePlaceholder": "Example: Checkup, cleaning, or tooth pain",
+  "trustPoints": [
+    {
+      "icon": "star",
+      "title": "4.8 Google Rating (43 reviews)",
+      "desc": "Verified patient reviews on Google for dental care."
+    },
+    {
+      "icon": "mapPinTrust",
+      "title": "Block D, Sector 61, Noida",
+      "desc": "Located at House no. 230, Basement, Block D, Sector 61."
+    },
+    {
+      "icon": "messageTrust",
+      "title": "1-tap WhatsApp booking",
+      "desc": "Choose your treatment and preferred slot, then send one clean message."
+    }
+  ]
+}

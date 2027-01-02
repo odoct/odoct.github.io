@@ -1,0 +1,35 @@
+{
+  "slug": "dr-wadhwa-skin-noida",
+  "name": "Dr. Wadhwa's Skin Clinic",
+  "specialty": "dermatology",
+  "categoryLabel": "Dermatology / Skin Clinic",
+  "area": "Noida Sector 75",
+  "city": "",
+  "rating": "4.4",
+  "reviewCount": "8",
+  "hoursShort": "Call or WhatsApp for today's timings",
+  "phoneDisplay": "+91 82878 83681",
+  "phoneRaw": "+918287883681",
+  "whatsappNumber": "918287883681",
+  "address": "F 103, Indosam 75, Sector 75, Noida, Uttar Pradesh 201316",
+  "landmark": "F 103, Indosam 75, Sector 75, Noida",
+  "mapsUrl": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x390cefca4b62ca45:0xabe43e9117a6d04c?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+  "notePlaceholder": "Example: Skin consultation or hair fall review",
+  "trustPoints": [
+    {
+      "icon": "star",
+      "title": "4.4 Google Rating (8 reviews)",
+      "desc": "Verified Google reviews from skin consultation patients in Sector 75."
+    },
+    {
+      "icon": "mapPinTrust",
+      "title": "Indosam 75, Sector 75, Noida",
+      "desc": "Located at F 103, Indosam 75, Sector 75."
+    },
+    {
+      "icon": "messageTrust",
+      "title": "1-tap WhatsApp booking",
+      "desc": "Choose your skin concern and preferred slot to send a quick request."
+    }
+  ]
+}

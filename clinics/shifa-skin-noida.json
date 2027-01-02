@@ -1,0 +1,35 @@
+{
+  "slug": "shifa-skin-noida",
+  "name": "Shifa Skin Clinic Dr Furkan Rana",
+  "specialty": "dermatology",
+  "categoryLabel": "Dermatology / Skin Clinic",
+  "area": "Noida Sector 62",
+  "city": "",
+  "rating": "4.8",
+  "reviewCount": "51",
+  "hoursShort": "Call or WhatsApp for today's timings",
+  "phoneDisplay": "+91 85128 26076",
+  "phoneRaw": "+918512826076",
+  "whatsappNumber": "918512826076",
+  "address": "23 And 235, Main Nehru Garden, near Sharma Pharmacy, Shital Vihar, Khora Colony, Sector 62, Ghaziabad, Noida, Uttar Pradesh 201020",
+  "landmark": "Main Nehru Garden, near Sharma Pharmacy, Sector 62",
+  "mapsUrl": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x390ce588c4c6fc05:0xa67d31ed36814bcd?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+  "notePlaceholder": "Example: First visit for skin or hair consultation",
+  "trustPoints": [
+    {
+      "icon": "star",
+      "title": "4.8 Google Rating (51 reviews)",
+      "desc": "Verified Google reviews from skin and hair consultation patients."
+    },
+    {
+      "icon": "mapPinTrust",
+      "title": "Main Nehru Garden, Sector 62",
+      "desc": "Near Sharma Pharmacy, Shital Vihar, Khora Colony."
+    },
+    {
+      "icon": "messageTrust",
+      "title": "1-tap WhatsApp booking",
+      "desc": "Choose your skin concern and preferred slot to send a quick request."
+    }
+  ]
+}

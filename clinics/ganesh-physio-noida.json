@@ -1,0 +1,35 @@
+{
+  "slug": "ganesh-physio-noida",
+  "name": "Ganesh Physiotherapy Clinic Centre",
+  "specialty": "physiotherapy",
+  "categoryLabel": "Physiotherapy Clinic",
+  "area": "Noida Sector 62 (Khora Rd)",
+  "city": "",
+  "rating": "4.9",
+  "reviewCount": "36",
+  "hoursShort": "Call or WhatsApp for today's timings",
+  "phoneDisplay": "+91 98911 29055",
+  "phoneRaw": "+919891129055",
+  "whatsappNumber": "919891129055",
+  "address": "Himalaya Enclave, RC-650 Navchetana, Khora Rd, near Mother India School, Ghaziabad, Uttar Pradesh 201309",
+  "landmark": "Himalaya Enclave, Khora Rd, near Mother India School",
+  "mapsUrl": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x390ce588ff2e0be3:0x81761cf51f3ac034?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+  "notePlaceholder": "Example: Back pain, neck stiffness, or knee pain",
+  "trustPoints": [
+    {
+      "icon": "star",
+      "title": "4.9 Google Rating (36 reviews)",
+      "desc": "Verified patient reviews on Google for physiotherapy sessions."
+    },
+    {
+      "icon": "mapPinTrust",
+      "title": "Khora Rd, near Sector 62",
+      "desc": "Himalaya Enclave, RC-650 Navchetana, near Mother India School."
+    },
+    {
+      "icon": "messageTrust",
+      "title": "1-tap WhatsApp booking",
+      "desc": "Pick your therapy need and preferred slot to message the clinic."
+    }
+  ]
+}

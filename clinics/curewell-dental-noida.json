@@ -1,0 +1,35 @@
+{
+  "slug": "curewell-dental-noida",
+  "name": "Curewell Dental Clinic",
+  "specialty": "dental",
+  "categoryLabel": "Dental Clinic",
+  "area": "Noida Sector 27 (Atta Market)",
+  "city": "",
+  "rating": "5.0",
+  "reviewCount": "15",
+  "hoursShort": "Call or WhatsApp for today's timings",
+  "phoneDisplay": "+91 84471 66142",
+  "phoneRaw": "+918447166142",
+  "whatsappNumber": "918447166142",
+  "address": "First Floor, behind Sab Mall, Atta Market, Sector 27, Noida, Uttar Pradesh 201301",
+  "landmark": "First Floor, behind Sab Mall, Atta Market, Sector 27",
+  "mapsUrl": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x390ce44e4ffd44e3:0x8c36b2c73c29960e?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+  "notePlaceholder": "Example: Checkup, cleaning, or tooth sensitivity",
+  "trustPoints": [
+    {
+      "icon": "star",
+      "title": "5.0 Google Rating (15 reviews)",
+      "desc": "Verified Google reviews from dental patients in Sector 27."
+    },
+    {
+      "icon": "mapPinTrust",
+      "title": "Atta Market, Sector 27, Noida",
+      "desc": "First Floor, behind Sab Mall, Atta Market."
+    },
+    {
+      "icon": "messageTrust",
+      "title": "1-tap WhatsApp booking",
+      "desc": "Choose your treatment and preferred slot, then send one clean message."
+    }
+  ]
+}

@@ -56,6 +56,11 @@ Omit `treatments` or `slots` in `CLINIC_CONFIG` to inherit the preset automatica
 - `rana-dental-noida/index.html` (Dental Clinic, Noida Sector 22)
 - `aam-aesthetic-dubai/index.html` (Dermatology / Aesthetic Clinic, Al Rigga, Deira, Dubai)
 - `dr-maged-derma-dubai/index.html` (Dermatology Clinic, Dubai Healthcare City)
+- `shifa-skin-noida/index.html` (Dermatology / Skin Clinic, Noida Sector 62)
+- `tooth-designers-noida/index.html` (Dental Clinic, Noida Sector 61)
+- `ganesh-physio-noida/index.html` (Physiotherapy Clinic, Noida Sector 62)
+- `curewell-dental-noida/index.html` (Dental Clinic, Noida Sector 27)
+- `dr-wadhwa-skin-noida/index.html` (Dermatology / Skin Clinic, Noida Sector 75)
 
 Source JSON configs live inside `clinics/`. Re-run `node scripts/new-clinic.mjs clinics/<slug>.json` after editing any clinic file.
 
